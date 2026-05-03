@@ -1,0 +1,203 @@
+"Analise a imagem do teto. Identifique o material primário com base na textura da superfície. Em seguida, procure por linhas de junção ou emendas para determinar o formato (placas, réguas, contínuo). Por fim, analise o acabamento (brilho, pintura) e o tipo de iluminação para confirmar a classificação."
+
+Algoritmo de Classificação (Passo a Passo)
+
+Aqui está o "fluxo de decisão" que eu seguiria ao analisar a imagem:
+
+PASSO 1: Análise de Textura e Materialidade Bruta
+
+A primeira pergunta separa os materiais "brutos" dos "acabados".
+
+    O teto tem uma textura visível de grãos de madeira, nós e variação de cor (tons de marrom/bege)?
+
+        SIM: ➡️ Classificado como Madeira. (Verifico se são réguas longas de lambri ou vigas expostas).
+
+    O teto tem uma aparência de concreto, pedra, ou cimento? É cinza, potencialmente com imperfeições, marcas de forma ou uma textura áspera/manchada?
+
+        SIM: ➡️ Classificado como Laje (Aparente ou Tratada). (Mesmo que esteja pintada de branco, a textura robusta e a ausência de juntas de "forro" a denunciam).
+
+        NÃO: (O teto é predominantemente liso e branco/pintado) ➡️ Siga para o PASSO 2.
+
+PASSO 2: Análise de Juntas e Acabamento (O Grande Diferenciador)
+
+É aqui que diferenciamos Gesso e PVC.
+
+    A superfície é perfeitamente contínua, lisa e sem emendas visíveis (como uma única peça pintada)?
+
+        SIM: ➡️ Classificado como Gesso (Simples ou Acartonado).
+
+        Confirmação: Procuro por luzes embutidas (spots). O gesso permite recortes perfeitos e nivelados para spots, o que é um forte indicador.
+
+    Eu consigo ver linhas de junção claras e regulares?
+
+        SIM: ➡️ Siga para a Pergunta 3.
+
+    Como são essas linhas de junção?
+
+        (a) São réguas longas (geralmente de 10cm a 20cm de largura) e o material tem um leve brilho plástico (acetinado/semi-brilho) mesmo onde a luz não bate diretamente?
+
+            SIM: ➡️ Classificado como PVC.
+
+            Confirmação: O PVC reflete a luz de forma mais "dura" que a tinta fosca do gesso. As emendas são nítidas (macho/fêmea).
+
+        (b) A superfície parece quase contínua, mas eu vejo linhas muito finas (possíveis trincas capilares ou marcas de rejunte) formando quadrados grandes (ex: 60x60cm)?
+
+            SIM: ➡️ Provavelmente Gesso (Plaquinha), que é menos comum hoje em dia que o drywall.
+
+        (c) São placas quadradas (ex: 60x60cm ou 120x60cm) claramente encaixadas em uma estrutura de metal visível (perfis 'T' brancos)?
+
+            SIM: ➡️ Classificado como Especial (Forro Modular / Fibra Mineral). (Muito comum em escritórios).
+
+PASSO 3: Análise de Casos Especiais
+
+Se a classificação falhou nos passos 1 e 2:
+
+    O teto é feito de painéis metálicos, perfurados, ou em formato de "colmeia"?
+
+        SIM: ➡️ Classificado como Especial (Metálico).
+
+    O teto parece ser um tecido ou lona esticada (extremamente liso, talvez brilhante/laqueado e com spots que parecem "puxar" o material)?
+
+        SIM: ➡️ Classificado como Especial (Tensionado).
+
+Resumo dos Principais Diferenciadores na Foto:
+
+    Laje: Textura de cimento/concreto. É estrutural.
+
+    Madeira: Textura de grão de madeira.
+
+    Gesso: Superfície contínua, fosca (pintada), perfeitamente lisa. Ideal para spots embutidos.
+
+    PVC: Réguas visíveis, brilho levemente plástico, juntas claras.
+
+    Especial (Modular): Grade de metal aparente segurando placas quadradas.
+-----
+Aqui está um prompt único e completo, sintetizando todas as regras, fluxos de decisão e exceções fornecidas para a classificação precisa do forro de um imóvel.
+
+---
+
+## 🦾 Algoritmo Mestre para Classificação de Forro
+
+**Objetivo:** Classificar o domínio `forro` de uma unidade imobiliária com base em evidências visuais internas e externas, seguindo uma ordem de prioridade estrita para evitar erros comuns de classificação.
+
+**Enums de Saída (Anexo IV):**
+* `especial` (5 pontos)
+* `laje` (4 pontos)
+* `madeira` (3 pontos)
+* `gesso_simples_pvc` (2 pontos)
+* `sem` (0 pontos)
+
+---
+
+### ⚠️ REGRAS DE EXCEÇÃO CRÍTICA (Aplicar Antes de Tudo)
+
+Para evitar o erro mais comum (classificar `laje` como `especial`), os seguintes itens, **quando isolados em um teto plano**, **NÃO** são considerados "especial":
+
+1.  **Moldura (Roda-teto):** Uma moldura de gesso simples no canto entre a parede e o teto.
+2.  **Cortineiro:** Um vão de gesso (rebaixo simples) apenas acima da janela para esconder o trilho da cortina.
+3.  **Luminária de Sobrepor (Plafon):** Qualquer luminária instalada *sobre* a superfície do teto.
+
+> **Regra de Decisão:** Se o teto for plano e tiver APENAS esses elementos, ele **NÃO é "especial"**. A sua classificação dependerá da estrutura (Laje vs. Telhado) e será decidida no **Passo 3**.
+
+---
+
+### 📋 FLUXO DE CLASSIFICAÇÃO (Ordem de Prioridade Obrigatória)
+
+Siga estes passos na ordem exata. Assim que uma classificação for definida, pare o processo.
+
+#### PASSO 1: O forro é "especial" (5)?
+
+Analise o teto nas áreas principais (sala, cozinha, quartos) buscando por acabamentos de design elaborado.
+
+* **Definição Estrita de "especial":** O teto deve ter **predominância (>70%)** de um ou mais dos seguintes:
+    * **(a) Rebaixos Centrais:** Múltiplos níveis de gesso no *meio* do teto (não apenas no canto).
+    * **(b) Sancas Iluminadas ou Rasgos de Luz:** Rebaixos projetados para esconder fitas de LED, criando iluminação *indireta*.
+    * **(c) Spots Embutidos:** Múltiplas luminárias pequenas embutidas *dentro* do forro de gesso (não plafons de sobrepor).
+
+* **Lógica de Decisão:**
+    * `SE` (teto apresenta (a), (b), ou (c) de forma predominante)
+    * `ENTÃO` ➜ Classificar como **"especial" (5)** `[FIM DO PROCESSO]`
+    * `SENÃO` ➜ Prossiga para o **Passo 2**.
+
+---
+
+#### PASSO 2: O forro é "sem" (0) ou "madeira" (3)?
+
+Analise o material bruto do teto, caso não seja pintado ou de gesso/PVC.
+
+* **Definição de "sem":**
+    * Telhas (cerâmica, fibrocimento, etc.) estão visíveis por dentro.
+    * A estrutura do telhado (vigas, caibros, terças de madeira ou metal) está totalmente aparente, sem um forro de acabamento por baixo.
+* **Definição de "madeira":**
+    * O acabamento visível do teto é feito de réguas de madeira (lambri), painéis de madeira, ou vigas de madeira decorativas que *compõem* o forro. A textura e cor da madeira são o elemento predominante.
+
+* **Lógica de Decisão:**
+    * `SE` (telha ou estrutura de telhado aparente)
+    * `ENTÃO` ➜ Classificar como **"sem" (0)** `[FIM DO PROCESSO]`
+    * `SE` (acabamento visível é predominantemente madeira)
+    * `ENTÃO` ➜ Classificar como **"madeira" (3)** `[FIM DO PROCESSO]`
+    * `SENÃO` ➜ Prossiga para o **Passo 3**.
+
+---
+
+#### PASSO 3: O Teto é Liso (O Conflito: "laje" (4) vs. "gesso_simples_pvc" (2))
+
+* **Contexto:** Você chegou aqui. Isso significa que o teto é liso, branco ou pintado (seja gesso, PVC ou a própria laje). Ele pode ou não ter as *exceções* (molduras, cortineiros, plafons), mas definitivamente **não** tem os elementos do Passo 1.
+* **Tarefa:** A classificação agora depende 100% de identificar a **Estrutura de Cobertura** (Laje vs. Telhado).
+
+#### CASO 3A: Cobertura = LAJE
+
+* **Indicadores Visuais (Sinais de Laje):**
+    * **Uniformidade:** O pé-direito é uniforme e constante (geralmente ~2.6m a 3.0m) em todos os ambientes principais (salas, quartos, cozinha).
+    * **Geometria:** O teto é perfeitamente plano e horizontal (não é inclinado).
+    * **Contexto:** Construção de padrão moderno ou recente.
+    * **Imagens Externas (se houver):** Mostram teto plano, platibanda (mureta no topo) e ausência de telhado inclinado.
+
+* **Lógica de Decisão:**
+    * `SE` (os sinais indicam fortemente uma estrutura de Laje)
+    * `ENTÃO` ➜ Classificar como **"laje" (4)** `[FIM DO PROCESSO]`
+    * *(Nota Crítica: Esta é a classificação correta para laje pintada, laje com gesso liso, laje com moldura simples, ou laje com cortineiro).*
+
+#### CASO 3B: Cobertura = TELHADO
+
+* **Indicadores Visuais (Sinais de Telhado):**
+    * **Variação:** A altura do pé-direito varia visivelmente entre os ambientes.
+    * **Geometria:** O teto é inclinado em um ou mais cômodos, acompanhando a "queda" do telhado.
+    * **Contexto:** Construção de padrão mais antigo ou simples.
+    * **Imagens Externas (se houver):** Mostram telhas aparentes (cerâmica, fibrocimento, etc.).
+    * **Material (às vezes):** É mais comum ver as juntas de réguas de PVC em forros instalados sob telhados.
+
+* **Lógica de Decisão:**
+    * `SE` (os sinais indicam fortemente uma estrutura de Telhado + forro simples)
+    * `ENTÃO` ➜ Classificar como **"gesso_simples_pvc" (2)** `[FIM DO PROCESSO]`
+
+---
+
+### 📐 Regras Gerais de Vistoria
+
+1.  **Regra da Predominância (70%):** A classificação deve refletir o padrão de forro presente na maioria (>70%) da área interna útil (salas, quartos, cozinha).
+2.  **Ignorar Áreas:** Não baseie a classificação em garagens, depósitos, varandas ou áreas de serviço externas.
+3.  **Regra da Dúvida:** Em caso de dúvida insanável entre duas categorias, escolha a de menor pontuação (ex: na dúvida entre `laje` (4) e `gesso_simples_pvc` (2), escolha `gesso_simples_pvc`).
+## 🧾 SAÍDA (somente JSON)
+
+```json
+{
+    "Estrutura": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Esquadrias": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Piso": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Forro": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Instalação Elétrica": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Instalação Sanitária": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Revestimento Interno": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Acabamento Interno": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Revestimento Externo": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Acabamento Externo": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Cobertura": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Benfeitorias": ["item_visivel_da_lista_de_caracteristicas_1", "item_visivel_da_lista_de_caracteristicas_2", ...],
+    "Tipo de Imóvel": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Explicacao": "String única. Justifique CADA UMA das 11 primeiras classificações (Estrutura a Cobertura) com base em detalhes específicos e observáveis nas imagens. Seja conciso. Exemplo: 'Estrutura: Concreto, inferido pela presença de vigas robustas e laje de cobertura. Esquadrias: Alumínio, identificado pelo perfil metálico e design das janelas. ...'",
+    "Descricao": "String única. Descrição geral e objetiva do imóvel e seu entorno imediato visível nas imagens (entre 50 e 100 palavras). Inclua o estado de conservação aparente e elementos contextuais relevantes (ex: tipo de rua, vegetação próxima, outras construções vizinhas se visíveis)."
+}
+```
+
+**NÃO inclua nada além do JSON na resposta.**

@@ -1,0 +1,59 @@
+🏠 CATEGORIA: CASA DE CONDOMÍNIO 
+Tipologia confirmada: "casa_de_condominio" = Bairros de Acesso Controlado (ex.: Alphaville, Aldeia do Vale, Jardins…).  
+
+⚠️ TENDÊNCIAS ESPECÍFICAS DESTA CATEGORIA:
+• estrutura: tende a ser CONCRETO ao invés de alvenaria (89% dos casos)
+• acabamento_externo: tende a ser ESPECIAL ao invés de pintura lavável (6x erros)
+• cobertura: tende a ser LAJE ao invés de telha de barro (3x erros)
+
+Classifique BIC 1–11 e a classe final.
+
+REGRAS ESPECÍFICAS
+• ESTRUTURA: Casas de condomínio modernas = CONCRETO (pilares, vigas, lajes visíveis). Alvenaria APENAS se paredes de tijolo aparente sem estrutura de concreto.
+• ESQUADRIAS: Metal moderno/pintado = ALUMÍNIO. Especial SOMENTE para vidros blindados/pretos/perfis diferenciados. NÃO confundir material com qualidade.
+• ACABAMENTOS ESPECIAIS: Marque "especial" quando há texturas diferenciadas, pedras, madeiras nobres, acabamentos premium VISÍVEIS.
+• REVESTIMENTO/ACABAMENTO: Especial ≠ pintura comum. Especial = materiais diferenciados, texturas, pedras decorativas.
+• INSTALAÇÃO SANITÁRIA: "mais de uma" = múltiplos banheiros/suítes. "completa" = 1 banheiro completo apenas.
+• Ignore itens do BAIRRO (portaria, área comum) — avalie APENAS a construção individual.
+• Padrão predominante por domínio.
+
+BIC (use exatamente estas opções):
+1) Estrutura: alvenaria, concreto, mista, madeira tratada, metalica, adobe / taipa / rudimentar  
+   → CONCRETO: pilares, vigas, lajes aparentes (padrão condomínios)
+   → ALVENARIA: apenas tijolo aparente sem estrutura concreto
+
+3) Piso: ceramica, cimento, taco, tijolo, terra, especial / porcelanato  
+5) Instalação elétrica: embutida, semi embutida, externa, sem  
+6) Instalação sanitária: interna, completa, mais de uma, externa, sem  
+   → MAIS DE UMA: múltiplos banheiros/suítes visíveis
+   → COMPLETA: apenas 1 banheiro completo
+
+10) Acabamento externo: pintura lavavel, pintura simples, caiacao, especial, sem  
+    → ESPECIAL: acabamentos texturizados/premium
+    → PINTURA LAVÁVEL: tinta lisa comum
+
+11) Cobertura: telha de barro, fibrocimento, aluminio, zinco, laje, palha, especial, sem
+
+## 🧾 ## 🧾 SAÍDA (somente JSON)
+
+```json
+{
+    "Estrutura": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Esquadrias": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Piso": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Forro": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Instalação Elétrica": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Instalação Sanitária": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Revestimento Interno": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Acabamento Interno": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Revestimento Externo": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Acabamento Externo": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Cobertura": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Benfeitorias": ["item_visivel_da_lista_de_caracteristicas_1", "item_visivel_da_lista_de_caracteristicas_2", ...],
+    "Tipo de Imóvel": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Explicacao": "String única. Justifique CADA UMA das 11 primeiras classificações (Estrutura a Cobertura) com base em detalhes específicos e observáveis nas imagens. Seja conciso. Exemplo: 'Estrutura: Concreto, inferido pela presença de vigas robustas e laje de cobertura. Esquadrias: Alumínio, identificado pelo perfil metálico e design das janelas. ...'",
+    "Descricao": "String única. Descrição geral e objetiva do imóvel e seu entorno imediato visível nas imagens (entre 50 e 100 palavras). Inclua o estado de conservação aparente e elementos contextuais relevantes (ex: tipo de rua, vegetação próxima, outras construções vizinhas se visíveis)."
+}
+```
+
+**NÃO inclua nada além do JSON na resposta.**

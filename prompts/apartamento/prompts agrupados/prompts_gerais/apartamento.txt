@@ -1,0 +1,124 @@
+# 🏢 CATEGORIA: APARTAMENTO  
+**Tipologia confirmada:** `"apartamento"` — unidade autônoma em edifício multifamiliar.
+
+---
+
+## ⚠️ DIRETRIZES GERAIS (OBRIGATÓRIAS)
+- **Predominância (~70%)**: classifique cada domínio pelo padrão que aparece na maior parte das **áreas relevantes**.
+- **Regra da Dúvida (sempre “por baixo”)**: em dúvida real entre duas opções válidas, **escolha a de menor pontuação/valor** (ex.: `especial/porcelanato` vs `ceramica` → **`ceramica`**).
+- **“sem”**: use **apenas** se o elemento estiver **claramente ausente** (não por falta de foto).
+- **Escopo**: avalie **somente a unidade** (interior e varanda privativa). **Ignore** itens coletivos do prédio (piscina, salão, academia, portaria).
+- **Saída**: **apenas JSON**, conforme o esquema no final.
+
+---
+
+## 🔎 TENDÊNCIAS ESPECÍFICAS DE APARTAMENTO (defaults quando não houver evidência contrária)
+- **Estrutura**: tende a ser **CONCRETO** (pilares, vigas, lajes).  
+- **Cobertura**: para a unidade, o teto visível tende a ser **LAJE** (mesmo se o edifício tiver cobertura técnica).  
+- **Instalação elétrica**: tende a ser **EMBUTIDA** (sem eletrodutos aparentes em paredes internas acabadas).  
+- **Revestimento/Acabamento interno** (não classificado aqui, mas útil como contexto): tende a ser **massa/pintura lavável**.
+
+> Se houver evidência **clara** contra essas tendências, classifique pelo que **você vê** seguindo as regras do domínio.
+
+---
+
+## 🧭 REGRAS ESPECÍFICAS POR DOMÍNIO (6 BIC)
+
+### 1) **Estrutura**  
+**Vocabulário:** `["alvenaria","concreto","mista","madeira tratada","metalica","adobe/taipa/rudimentar","NA"]`  
+**Decisão (ordem prática):**  
+- **concreto** → indícios de sistema estrutural independente (pilares/vigas/lajes), pé-direito uniforme, edifício multifamiliar.  
+- **alvenaria** → **apenas** se houver evidência direta de paredes portantes **sem** sistema em concreto (raro em apartamento).  
+- **mista** → **somente** se houver, na unidade, dois sistemas estruturais diferentes **claros** (ex.: mezanino metálico estrutural integrado + concreto).  
+- **madeira tratada/metalica/adobe…** → use somente com evidência inequívoca e predominante.  
+- **NA** → impossível determinar.  
+**Anti-erro**: sem evidência contrária, **prefira “concreto”** (padrão em edifícios).
+
+---
+
+### 2) **Piso** (áreas sociais/quartos)  
+**Vocabulário:** `["ceramica","cimento","taco","tijolo","terra","especial/porcelanato","NA"]`  
+**Decisão (ordem prática):**  
+- **especial/porcelanato** → confirmar **≥3/5**: (1) **brilho/reflexo** nítido; (2) **peças ≥60 cm**; (3) **rejunte fino/retificado**; (4) **padrão visual premium** (mármore/madeira/cimento de alto padrão); (5) **ambiente moderno/reformado**.  
+- **ceramica** → peças 30×30/45×45/60×60, **rejunte grosso visível**, brilho ausente/leve, aspecto comum.  
+- **cimento** → cimento queimado/alisado **sem rejunte** (não confundir com cerâmica cinza com rejunte).  
+- **taco / tijolo / terra** → quando **predominarem** explicitamente.  
+- **NA** → piso não visível.  
+**Predominância**: priorize **salas, quartos e circulação**; ignore banheiros/cozinhas para decidir o piso **predominante**.  
+**Dúvida**: entre `especial/porcelanato` e `ceramica`, **escolha `ceramica`**.
+
+---
+
+### 3) **Instalação Elétrica**  
+**Vocabulário:** `["embutida","semi embutida","externa","sem","NA"]`  
+**Decisão:**  
+- **embutida** → tomadas/interruptores embutidos, **sem** canaletas/eletrodutos aparentes.  
+- **semi embutida** → **parte** do percurso com canaletas ou conduítes aparentes.  
+- **externa** → fiação/eletrodutos **expostos** em grande parte.  
+- **sem** → ausência total (raro).  
+- **NA** → sem evidências nas imagens.  
+**Dúvida**: entre `embutida` e `semi embutida`, **prefira `embutida`**.
+
+---
+
+### 4) **Instalação Sanitária**  
+**Vocabulário:** `["interna","completa","mais de uma","externa","sem","NA"]`  
+**Procedimento (obrigatório):** inventarie **todos** os ambientes sanitários (banheiros/lavabos) vistos nas imagens.  
+**Hierarquia de classificação:**  
+1. **mais de uma** → **2+** ambientes sanitários.  
+2. **externa** → **1** ambiente sanitário fora do corpo principal (raro em ap.).  
+3. **completa** → **1** banheiro **interno completo** (vaso + pia + chuveiro).  
+4. **interna** → **1** banheiro **interno incompleto**.  
+5. **sem** → nenhum ambiente sanitário encontrado.  
+6. **NA** → impossível confiar no inventário.
+
+---
+
+### 5) **Acabamento Externo** (fachada da **unidade**/varanda visível na foto)  
+**Vocabulário:** `["pintura lavavel","pintura simples","caiacao","especial","sem","NA"]`  
+**Decisão:**  
+- **pintura lavavel (padrão)** → pintura acrílica/látex homogênea, boa conservação.  
+- **pintura simples** → desgaste, falhas, cobertura irregular.  
+- **caiacao** → cal esbranquiçada, porosa (muito raro em edifício urbano).  
+- **especial** → **apenas** com evidência inequívoca de **textura de relevo** (grafiato etc.) **ou** técnica premium/efeitos especiais, **predominantes** na área avaliada da **unidade**.  
+- **sem** → reboco cru/bloco aparente (inacabado).  
+- **NA** → fachada/varanda da unidade não visível.  
+**Dúvida**: entre `pintura lavavel` e `especial`, **escolha `pintura lavavel`**.
+
+---
+
+### 6) **Cobertura** (leia a partir do que é visível na unidade; em ap. geralmente será o **teto interno**)  
+**Vocabulário:** `["telha de barro","fibrocimento","aluminio","zinco","laje","palha","especial","sem","NA"]`  
+**Decisão:**  
+- **laje** → teto plano típico de edifício, platibanda/cobertura plana (o mais comum como percepção de teto interno).  
+- **especial** → shingle/sanduíche/policarbonato/vidro predominantes **na área da unidade** (raro).  
+- **telha de barro/fibrocimento/aluminio/zinco/palha** → **somente** se houver evidência direta visível a partir da unidade/varanda que justifique.  
+- **sem** → ausência de cobertura (inacabado – improvável em ap.).  
+- **NA** → cobertura não inferível pelas imagens fornecidas.  
+**Predominância**: classifique pelo material que cobre **>70%** da área **visível/inferível**.  
+**Dúvida**: entre `laje` e outra opção sem evidência clara, **escolha `laje`**.
+
+---
+
+## 🧾 SAÍDA (somente JSON)
+```json
+{
+    "Estrutura": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Esquadrias": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Piso": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Forro": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Instalação Elétrica": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Instalação Sanitária": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Revestimento Interno": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Acabamento Interno": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Revestimento Externo": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Acabamento Externo": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Cobertura": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Benfeitorias": ["item_visivel_da_lista_de_caracteristicas_1", "item_visivel_da_lista_de_caracteristicas_2", ...],
+    "Tipo de Imóvel": "VALOR_DA_LISTA_DE_CARACTERISTICAS_OU_NA",
+    "Explicacao": "String única. Justifique CADA UMA das 11 primeiras classificações (Estrutura a Cobertura) com base em detalhes específicos e observáveis nas imagens. Seja conciso. Exemplo: 'Estrutura: Concreto, inferido pela presença de vigas robustas e laje de cobertura. Esquadrias: Alumínio, identificado pelo perfil metálico e design das janelas. ...'",
+    "Descricao": "String única. Descrição geral e objetiva do imóvel e seu entorno imediato visível nas imagens (entre 50 e 100 palavras). Inclua o estado de conservação aparente e elementos contextuais relevantes (ex: tipo de rua, vegetação próxima, outras construções vizinhas se visíveis)."
+}
+```
+
+**NÃO inclua nada além do JSON na resposta.**

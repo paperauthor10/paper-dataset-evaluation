@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta http-equiv="content-type" content="text/html;charset=utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="title" content="CMO Construtora - Goiânia-GO" />
+  <meta name="description" content="Confira os imóveis da Construtora CMO em Goiânia." />
+  <meta name="keywords" content="imóveis, apartamentos, minha casa minha vida, goiânia, construtora em goiânia" />
+  <title>CMO Construtora - Goiânia-GO</title>
+
+  <link  href="https://www.cmoconstrutora.com.br/public/uploads/080175f9082ed39f96e44caecdadd967.png" rel="shortcut icon" type="image/png" />
+	
+  <!-- jQuery -->
+  <script src="https://www.cmoconstrutora.com.br/public/javascript/jquery-3.3.1.min.js"></script>
+
+  <script type="text/javascript">
+    var base_url = 'https://www.cmoconstrutora.com.br/';
+  </script>
+
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,700,900&display=swap" rel="stylesheet">
+  <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+
+  
+  <link  href="https://www.cmoconstrutora.com.br/public/plugins/bootstrap/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+	  <link  href="https://www.cmoconstrutora.com.br/public/plugins/owl-carousel/owl.carousel.min.css" rel="stylesheet" type="text/css" />
+	  <link  href="https://www.cmoconstrutora.com.br/public/plugins/slick/slick.css" rel="stylesheet" type="text/css" />
+	  <link  href="https://www.cmoconstrutora.com.br/public/plugins/fancybox/jquery.fancybox.min.css" rel="stylesheet" type="text/css" />
+	  <link  href="https://www.cmoconstrutora.com.br/public/plugins/jquery.mCustomScrollbar/jquery.mCustomScrollbar.min.css" rel="stylesheet" type="text/css" />
+	  <link  href="https://www.cmoconstrutora.com.br/public/plugins/iziModal/css/iziModal.min.css" rel="stylesheet" type="text/css" />
+	  <link  href="https://www.cmoconstrutora.com.br/public/plugins/sweetalert2/dist/sweetalert2.min.css" rel="stylesheet" type="text/css" />
+	  <link  href="https://www.cmoconstrutora.com.br/public/stylesheets/style.css?20250923034403" rel="stylesheet" type="text/css" />
+	  <link  href="https://www.cmoconstrutora.com.br/public/stylesheets/responsive.css" rel="stylesheet" type="text/css" />
+	
+
+  <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+  <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+  <!--[if lt IE 9]>
+  <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+  <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+  <script src="//cdnjs.cloudflare.com/ajax/libs/jquery-ajaxtransport-xdomainrequest/1.0.2/jquery.xdomainrequest.min.js"></script><![endif]-->
+
+      <!-- SEO Padrão -->
+<meta name="google-site-verification" content="bKgvy4b6hOvlWnzdi8mfocMTAiG665Jbk9MEL9zHklM" />
+<script id="navegg" type="text/javascript" src="//tag.navdmp.com/tm34529.js"></script>
+
+<!-- Google tag (gtag.js) --> <script async src="https://www.googletagmanager.com/gtag/js?id=AW-995417620"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'AW-995417620'); </script>
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KX5KCX8S');</script>
+<!-- End Google Tag Manager -->
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-6364127-5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-6364127-5');
+</script>
+
+<!-- Google tag (gtag.js) --> <script async src="https://www.googletagmanager.com/gtag/js?id=G-5L45CT0M5Q"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-5L45CT0M5Q'); </script>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '605154889647926');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=605154889647926&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->  
+  
+  </head>
+
+<body>
+  
+      <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KX5KCX8S"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->  
+  <div class="site-wrapper">
+
+    <div id="menu-topo">
+      <div class="container-fluid">
+        <div class="content-topo">
+          <ul class="clearfix">
+            <li><a href="https://www.cmoconstrutora.com.br/sobre-a-cmo">Sobre a CMO</a></li>
+            <li><a href="https://www.cmoconstrutora.com.br/sou-corretor">Sou corretor</a></li>
+            <li><a href="https://cmoconstrutora.com.br/blog/" target="_blank">Blog</a></li>
+            <li><a href="https://cmoconstrutora.com.br/cmo-mais">CMO + ESG</a></li>
+            <li><a href="https://www.cmoconstrutora.com.br/contato">Fale conosco</a></li>
+            <li><a class="menu-cliente" href="https://www.cmoconstrutora.com.br/sou-cliente">Sou cliente</a></li>
+          </ul>
+          <div class="telefones">
+            <span class="central">Sede CMO</span>
+            <span class="telefone"><i class="icon telefone"></i>(62) 3216-4272</span>                      </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="menuCompleto">
+
+      <div class="logo">
+        <a href="https://www.cmoconstrutora.com.br/" class="navbar-brand">
+          <img src="https://www.cmoconstrutora.com.br/public/images/logo-white.png" class="logo" />
+        </a>
+        <button class="close"></button>
+      </div>
+
+      <ul class="menu">
+        <li class="nav-item busca">
+          <form id="form-busca" method="post">
+            <input id="busca" name="busca" type="text" placeholder="Buscar no site" />
+            <button class="btn-busca" type="submit">
+              <span class="icone-busca"></span>
+            </button>
+          </form>
+        </li>
+        <li><a href="https://www.cmoconstrutora.com.br/sobre-a-cmo">Sobre a CMO</a></li>
+        <li><a href="https://www.cmoconstrutora.com.br/sou-corretor">Sou corretor</a></li>
+        <li><a href="https://cmoconstrutora.com.br/blog/" target="_blank">Blog</a></li>
+        <li><a href="https://cmoconstrutora.com.br/cmo-mais">CMO + ESG</a></li>
+        <li><a href="https://www.cmoconstrutora.com.br/contato">Fale conosco</a></li>
+        <li><a class="menu-cliente" href="https://www.cmoconstrutora.com.br/sou-cliente">Sou cliente</a></li>
+      </ul>
+
+              <div class="menu-categorias">
+          <h4>Imóveis:</h4>
+          <ul class="clearfix">
+                          <li><a href="https://www.cmoconstrutora.com.br/imoveis/filtro/categoria=em-obras">Em Obras</a></li>
+                          <li><a href="https://www.cmoconstrutora.com.br/imoveis/filtro/categoria=lancamento">Lançamento</a></li>
+                          <li><a href="https://www.cmoconstrutora.com.br/imoveis/filtro/categoria=pronto-para-morar">Pronto para morar</a></li>
+                      </ul>
+        </div>
+      
+      <div class="telefones tel-menu">
+        <span class="central">Central de Vendas</span>
+        <span class="telefone"><i class="icon telefone"></i>(62) 3216-4272</span>              </div>
+
+    </div>
+
+    <header id="header" class="">
+      <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+          <div class="row menu-header">
+
+            <div class="col-md-3 col-5">
+              <div class="navbar-header">
+                <a href="https://www.cmoconstrutora.com.br/" class="navbar-brand">
+                  <img src="https://www.cmoconstrutora.com.br/public/uploads/9f59c0d8f0108a42fcc22df25a3e4da8.png" alt="CMO Construtora - Goiânia-GO" class="logo img-responsive" />
+                </a>
+              </div>
+            </div>
+
+            <div class="col-md-9 col-7">
+              <div class="navbar-right">
+                <div class="filtro-empreendimentos">
+                  <ul class="clearfix">
+                                            <li><a href="https://www.cmoconstrutora.com.br/imoveis/filtro/categoria=em-obras">Em Obras</a></li>
+                                            <li><a href="https://www.cmoconstrutora.com.br/imoveis/filtro/categoria=lancamento">Lançamento</a></li>
+                                            <li><a href="https://www.cmoconstrutora.com.br/imoveis/filtro/categoria=pronto-para-morar">Pronto para morar</a></li>
+                                      </ul>
+                  <div class="bloco-busca">
+                    <form id="form-busca" method="post">
+                      <input id="busca" name="busca" type="text" placeholder="O que você procura?" value="" />
+                      <button class="btn-busca" type="submit"></button>
+                    </form>
+                  </div>
+                </div>
+                <div class="nav-item menu">
+                  <button class="navbar-toggler" type="button">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </nav>
+    </header><section id="banner-home" class="banners clearfix">
+  <div class="slider owl-carousel">
+          <div id="banner-31" class="item b-padrao">
+
+        <img class="banner-home-mobile" src="https://www.cmoconstrutora.com.br/public/uploads/3989614c2b0f797f0263fbc475c9fec9.png" alt="" />
+        <img class="banner-home-full" src="https://www.cmoconstrutora.com.br/public/uploads/2abbcd6a7abb7807cc5c22ba890850b6.png" alt="" />
+
+                    <a href="https://materiais.cmoconstrutora.com.br/casamerica" target="_blank" class="btn btn-default btn-banner btn-full"> <i class="arrow-white"></i></a>
+                        </div>
+          <div id="banner-30" class="item b-padrao">
+
+        <img class="banner-home-mobile" src="https://www.cmoconstrutora.com.br/public/uploads/5037b7eced772714d7c7b79b0766a63b.png" alt="" />
+        <img class="banner-home-full" src="https://www.cmoconstrutora.com.br/public/uploads/362894c3ba9d4b252c571a409b7abf39.png" alt="" />
+
+                    <a href="http://verdemaris.com.br" target="_blank" class="btn btn-default btn-banner btn-full"> <i class="arrow-white"></i></a>
+                        </div>
+          <div id="banner-29" class="item b-padrao">
+
+        <img class="banner-home-mobile" src="https://www.cmoconstrutora.com.br/public/uploads/fb475db0cbc1d6d79cc0fab7c242c58c.png" alt="" />
+        <img class="banner-home-full" src="https://www.cmoconstrutora.com.br/public/uploads/ef106cb76aeba2e553518b5a3e3e11bb.png" alt="" />
+
+                    <a href="https://materiais.cmoconstrutora.com.br/lancamento-aurora-lago-das-rosas" target="_blank" class="btn btn-default btn-banner btn-full"> <i class="arrow-white"></i></a>
+                        </div>
+          <div id="banner-28" class="item b-padrao">
+
+        <img class="banner-home-mobile" src="https://www.cmoconstrutora.com.br/public/uploads/6e208f6be86bec92f8a72e1c2d9baf21.png" alt="" />
+        <img class="banner-home-full" src="https://www.cmoconstrutora.com.br/public/uploads/c0d3fb22d24ae48add1ccfba26fa05be.png" alt="" />
+
+                    <a href="https://cmoconstrutora.com.br/imoveis/varandas-flamboyant" target="_blank" class="btn btn-default btn-banner btn-full"> <i class="arrow-white"></i></a>
+                        </div>
+          <div id="banner-27" class="item b-padrao">
+
+        <img class="banner-home-mobile" src="https://www.cmoconstrutora.com.br/public/uploads/b0d7a5ee1c80ebe541b12cf35d55e0f1.jpg" alt="" />
+        <img class="banner-home-full" src="https://www.cmoconstrutora.com.br/public/uploads/41fa0e7920cc57724ea8f80c418f454e.jpg" alt="" />
+
+                    <a href="https://cmoconstrutora.com.br/imoveis/solo-vaca-brava" target="_blank" class="btn btn-default btn-banner btn-full"> <i class="arrow-white"></i></a>
+                        </div>
+          <div id="banner-26" class="item b-padrao">
+
+        <img class="banner-home-mobile" src="https://www.cmoconstrutora.com.br/public/uploads/4457d43b50a64a3d917eaab145540103.png" alt="" />
+        <img class="banner-home-full" src="https://www.cmoconstrutora.com.br/public/uploads/05d406f5b5fa8a7339fc2112ed93370d.png" alt="" />
+
+                    <a href="https://cmoconstrutora.com.br/imoveis/residencial-floramazonia" target="_blank" class="btn btn-default btn-banner btn-full"> <i class="arrow-white"></i></a>
+                        </div>
+      </div>
+  <div class="owl-nav-container">
+          <div class="item" data-id="banner-31">
+        <h5><span class="contador">01</span>Casamérica</h5>
+      </div>
+          <div class="item" data-id="banner-30">
+        <h5><span class="contador">02</span>Verde Maris </h5>
+      </div>
+          <div class="item" data-id="banner-29">
+        <h5><span class="contador">03</span>Aurora Lago das Rosas</h5>
+      </div>
+          <div class="item" data-id="banner-28">
+        <h5><span class="contador">04</span>Varandas Flamboyant</h5>
+      </div>
+          <div class="item" data-id="banner-27">
+        <h5><span class="contador">05</span>Solo Vaca Brava</h5>
+      </div>
+          <div class="item" data-id="banner-26">
+        <h5><span class="contador">06</span>Residencial Floramazônia</h5>
+      </div>
+      </div>
+  <a class="arrow"></a>
+</section>
+
+  <section id="lancamento">
+    <div class="lancamento-item logo-item logo-lowres">
+      <a href="https://www.cmoconstrutora.com.br/imoveis/verde-maris-">
+                  <img src="https://www.cmoconstrutora.com.br/public/uploads/f2563f9860a9fda4dea19e060d647651.png" alt="Verde Maris " />
+              </a>
+    </div>
+
+    <div class="row no-gutters">
+      <div class="col-lg-6 matchHeight">
+        <div class="bloco-informacao">
+          <span class="small-text">Novo lançamento CMO</span>
+          <h3>Verde Maris </h3>
+          <div class="chamada">
+            <p></p>
+          </div>
+          <a href="https://www.cmoconstrutora.com.br/imoveis/verde-maris-" class="btn btn-default">Saiba mais <i class="arrow-white"></i></a>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-sm-6 item-col matchHeight">
+        <div class="lancamento-item logo-item">
+          <a href="https://www.cmoconstrutora.com.br/imoveis/verde-maris-">
+                          <img src="https://www.cmoconstrutora.com.br/public/uploads/f2563f9860a9fda4dea19e060d647651.png" alt="Verde Maris " />
+                      </a>
+        </div>
+      </div>
+      
+            <div class="col-lg-3 col-sm-6 item-col matchHeight">
+              <div class="lancamento-item" style="background-image: url(https://www.cmoconstrutora.com.br/public/uploads/f6b801a12928ffa5215988a4a7b609f5.jpg);">
+                <div class="descricao">
+                  <span class="espaco">VIVA O EXTRAORDINÁRIO TODOS OS DIAS</span>
+                  <span class="detalhe"></span>
+                </div>
+              </div>
+            </div>
+
+      
+            <div class="col-lg-3 col-sm-6 item-col matchHeight">
+              <div class="lancamento-item" style="background-image: url(https://www.cmoconstrutora.com.br/public/uploads/2227d4f88c8f89770807bbb627ebccbc.jpg);">
+                <div class="descricao">
+                  <span class="espaco">APARTAMENTOS</span>
+                  <span class="detalhe">2Q, 2 e 3 suítes, 60 a 101m²</span>
+                </div>
+              </div>
+            </div>
+
+      
+            <div class="col-lg-3 col-sm-6 item-col matchHeight">
+              <div class="lancamento-item" style="background-image: url(https://www.cmoconstrutora.com.br/public/uploads/bc5743a7d5c69a6a0ea0fa56e3c9c93e.jpg);">
+                <div class="descricao">
+                  <span class="espaco">LAZER COMPLETO</span>
+                  <span class="detalhe">Piscina aquecida e com tratamento em ozônio</span>
+                </div>
+              </div>
+            </div>
+
+      
+            <div class="col-lg-3 col-sm-6 item-col matchHeight">
+              <div class="lancamento-item" style="background-image: url(https://www.cmoconstrutora.com.br/public/uploads/75fe1f8b7eea43250f4d2fb69c66f32f.jpg);">
+                <div class="descricao">
+                  <span class="espaco">SINTA O BEM-ESTAR EM SUA PROFUNDIDADE</span>
+                  <span class="detalhe"></span>
+                </div>
+              </div>
+            </div>
+
+      
+      <div class="col-lg-3 col-sm-6 item-col">
+        <div class="lancamento-item" style="background-color: #425866;"></div>
+      </div>
+
+    </div>
+  </section>
+
+
+<section id="empreendimentos-home">
+  <div class="container-fluid">
+
+    <div class="title">
+      <h3>Empreendimentos</h3>
+    </div>
+
+    <div class="bloco-empreendimentos">
+      <div id="filtro-empreendimento">
+        <ul class="clearfix">
+                        <li class="active"><a href="#cat-todos">Todos</a></li>
+                        <li class=""><a href="#cat-em-obras">Em Obras</a></li>
+                        <li class=""><a href="#cat-lancamento">Lançamento</a></li>
+                        <li class=""><a href="#cat-pronto-para-morar">Pronto para morar</a></li>
+                  </ul>
+        <select>
+                        <option select="selected" value="#cat-todos">Todos</option>
+                        <option  value="#cat-em-obras">Em Obras</option>
+                        <option  value="#cat-lancamento">Lançamento</option>
+                        <option  value="#cat-pronto-para-morar">Pronto para morar</option>
+                  </select>
+        <a href="https://www.cmoconstrutora.com.br/imoveis" class="filtrar"><i class="icon-filtro"></i>Filtrar</a>
+      </div>
+
+                <div id="cat-todos" class="lista-empreendimentos ativo clearfix">
+
+                            <div class="empreendimento-item" style="background-image: url(https://www.cmoconstrutora.com.br/public/uploads/cache/fa777b41903de4e2f5228097bf97fe6e-414x610.jpg);">
+                  <a href="https://www.cmoconstrutora.com.br/imoveis/residencial-varandas-bueno"></a>
+                                      <div class="categorias">
+                                              <a href="https://www.cmoconstrutora.com.br/imoveis/filtro/categoria=em-obras" style="background: #ea4945">Em Obras</a>
+                                          </div>
+                                    <div class="detalhes">
+                    <h4><a href="https://www.cmoconstrutora.com.br/imoveis/residencial-varandas-bueno">Residencial Varandas Bueno</a></h4>
+                    <span class="endereco">Setor Bueno</span>
+                    <span class="chamada">
+                      2Q e 3Q                      |
+                      64 a 100m²
+                    </span>
+                  </div>
+                </div>
+                            <div class="empreendimento-item" style="background-image: url();">
+                  <a href="https://www.cmoconstrutora.com.br/imoveis/casamerica"></a>
+                                      <div class="categorias">
+                                              <a href="https://www.cmoconstrutora.com.br/imoveis/filtro/categoria=lancamento" style="background: #1782b4">Lançamento</a>
+                                          </div>
+                                    <div class="detalhes">
+                    <h4><a href="https://www.cmoconstrutora.com.br/imoveis/casamerica">Casamérica</a></h4>
+                    <span class="endereco">Parque Amazônia</span>
+                    <span class="chamada">
+                                            
+                      
+                    </span>
+                  </div>
+                </div>
+                            <div class="empreendimento-item" style="background-image: url(https://www.cmoconstrutora.com.br/public/uploads/cache/cd45d1708d478f06f7e82bd82bf74a22-414x610.png);">
+                  <a href="https://www.cmoconstrutora.com.br/imoveis/raizes-parque-cascavel-"></a>
+                                      <div class="categorias">
+                                              <a href="https://www.cmoconstrutora.com.br/imoveis/filtro/categoria=pronto-para-morar" style="background: #73b175">Pronto para morar</a>
+                                          </div>
+                                    <div class="detalhes">
+                    <h4><a href="https://www.cmoconstrutora.com.br/imoveis/raizes-parque-cascavel-">Raízes Parque Cascavel </a></h4>
+                    <span class="endereco">Setor Vila Rosa</span>
+                    <span class="chamada">
+                      2Q                      |
+                      55 a 56m²
+                    </span>
+                  </div>
+                </div>
+                            <div class="empreendimento-item" style="background-image: url(https://www.cmoconstrutora.com.br/public/uploads/cache/f24d2b0ec568fc83abc6f482c015cffe-414x610.jpg);">
+                  <a href="https://www.cmoconstrutora.com.br/imoveis/ritmo-bueno"></a>
+                                      <div class="categorias">
+                                              <a href="https://www.cmoconstrutora.com.br/imoveis/filtro/categoria=pronto-para-morar" style="background: #73b175">Pronto para morar</a>
+                                          </div>
+                                    <div class="detalhes">
+                    <h4><a href="https://www.cmoconstrutora.com.br/imoveis/ritmo-bueno">Ritmo Bueno</a></h4>
+                    <span class="endereco">Setor Bueno</span>
+                    <span class="chamada">
+                      1QQ, 2Q e 3Q                      |
+                      39 a 88m²
+                    </span>
+                  </div>
+                </div>
+                      </div>
+                <div id="cat-em-obras" class="lista-empreendimentos  clearfix">
+
+                            <div class="empreendimento-item" style="background-image: url(https://www.cmoconstrutora.com.br/public/uploads/cache/e27bb3a3b16134467cf0d182f7115517-414x610.jpg);">
+                  <a href="https://www.cmoconstrutora.com.br/imoveis/residencial-viverde-areiao"></a>
+                                      <div class="categorias">
+                                              <a href="https://www.cmoconstrutora.com.br/imoveis/filtro/categoria=em-obras" style="background: #ea4945">Em Obras</a>
+                                          </div>
+                                    <div class="detalhes">
+                    <h4><a href="https://www.cmoconstrutora.com.br/imoveis/residencial-viverde-areiao">Residencial Viverde Areião</a></h4>
+                    <span class="endereco">Setor Pedro Ludovico</span>
+                    <span class="chamada">
+                      2Q e 3Q                      |
+                      70 a 119m²
+                    </span>
+                  </div>
+                </div>
+                            <div class="empreendimento-item" style="background-image: url(https://www.cmoconstrutora.com.br/public/uploads/cache/ff163140613c48e8ccf544c65d18570e-414x610.jpg);">
+                  <a href="https://www.cmoconstrutora.com.br/imoveis/residencial-vistamerica"></a>
+                                      <div class="categorias">
+                                              <a href="https://www.cmoconstrutora.com.br/imoveis/filtro/categoria=em-obras" style="background: #ea4945">Em Obras</a>
+                                          </div>
+                                    <div class="detalhes">
+                    <h4><a href="https://www.cmoconstrutora.com.br/imoveis/residencial-vistamerica">Residencial Vistamérica</a></h4>
+                    <span class="endereco">Setor Jardim América</span>
+                    <span class="chamada">
+                      1Q e 2Q                      |
+                      61 a 79m²
+                    </span>
+                  </div>
+                </div>
+                            <div class="empreendimento-item" style="background-image: url(https://www.cmoconstrutora.com.br/public/uploads/cache/4edde2aeed9218500af1f04cb4fa549c-414x610.jpg);">
+                  <a href="https://www.cmoconstrutora.com.br/imoveis/residencial-floramazonia"></a>
+                                      <div class="categorias">
+                                              <a href="https://www.cmoconstrutora.com.br/imoveis/filtro/categoria=em-obras" style="background: #ea4945">Em Obras</a>
+                                          </div>
+                                    <div class="detalhes">
+                    <h4><a href="https://www.cmoconstrutora.com.br/imoveis/residencial-floramazonia">Residencial Floramazônia</a></h4>
+                    <span class="endereco">Parque Amazônia</span>
+                    <span class="chamada">
+                      1Q e 2Q                      |
+                      60 a 73m²
+                    </span>
+                  </div>
+                </div>
+                            <div class="empreendimento-item" style="background-image: url(https://www.cmoconstrutora.com.br/public/uploads/cache/92ec97cecea808d4029c9ccbf7d008e6-414x610.jpg);">
+                  <a href="https://www.cmoconstrutora.com.br/imoveis/solo-vaca-brava"></a>
+                                      <div class="categorias">
+                                              <a href="https://www.cmoconstrutora.com.br/imoveis/filtro/categoria=em-obras" style="background: #ea4945">Em Obras</a>
+                                          </div>
+                                    <div class="detalhes">
+                    <h4><a href="https://www.cmoconstrutora.com.br/imoveis/solo-vaca-brava">Solo Vaca Brava</a></h4>
+                    <span class="endereco">Nova Suíça</span>
+                    <span class="chamada">
+                      2Q e 3Q                      |
+                      65 a 109m²
+                    </span>
+                  </div>
+                </div>
+                      </div>
+                <div id="cat-lancamento" class="lista-empreendimentos  clearfix">
+
+                            <div class="empreendimento-item" style="background-image: url(https://www.cmoconstrutora.com.br/public/uploads/cache/89c1e4abf502045335495ee3ee73a967-414x610.jpg);">
+                  <a href="https://www.cmoconstrutora.com.br/imoveis/verde-maris-"></a>
+                                      <div class="categorias">
+                                              <a href="https://www.cmoconstrutora.com.br/imoveis/filtro/categoria=lancamento" style="background: #1782b4">Lançamento</a>
+                                          </div>
+                                    <div class="detalhes">
+                    <h4><a href="https://www.cmoconstrutora.com.br/imoveis/verde-maris-">Verde Maris </a></h4>
+                    <span class="endereco">Setor Marista</span>
+                    <span class="chamada">
+                      2Q e 3Q                      |
+                      60 a 101m²
+                    </span>
+                  </div>
+                </div>
+                            <div class="empreendimento-item" style="background-image: url(https://www.cmoconstrutora.com.br/public/uploads/cache/dd9220481d9532ad3306c9e4dc7ae7dc-414x610.jpg);">
+                  <a href="https://www.cmoconstrutora.com.br/imoveis/varandas-flamboyant"></a>
+                                      <div class="categorias">
+                                              <a href="https://www.cmoconstrutora.com.br/imoveis/filtro/categoria=lancamento" style="background: #1782b4">Lançamento</a>
+                                          </div>
+                                    <div class="detalhes">
+                    <h4><a href="https://www.cmoconstrutora.com.br/imoveis/varandas-flamboyant">Varandas Flamboyant</a></h4>
+                    <span class="endereco">Alto da Glória</span>
+                    <span class="chamada">
+                      2Q e 3Q                      |
+                      65 a 103m²
+                    </span>
+                  </div>
+                </div>
+                            <div class="empreendimento-item" style="background-image: url(https://www.cmoconstrutora.com.br/public/uploads/cache/7923a417decdfe646df8ecb778d732eb-414x610.jpg);">
+                  <a href="https://www.cmoconstrutora.com.br/imoveis/aurora-lago-das-rosas"></a>
+                                      <div class="categorias">
+                                              <a href="https://www.cmoconstrutora.com.br/imoveis/filtro/categoria=lancamento" style="background: #1782b4">Lançamento</a>
+                                          </div>
+                                    <div class="detalhes">
+                    <h4><a href="https://www.cmoconstrutora.com.br/imoveis/aurora-lago-das-rosas">Aurora Lago das Rosas</a></h4>
+                    <span class="endereco">Setor Oeste</span>
+                    <span class="chamada">
+                      2Q e 3Q                      |
+                      65 a 116m²
+                    </span>
+                  </div>
+                </div>
+                            <div class="empreendimento-item" style="background-image: url();">
+                  <a href="https://www.cmoconstrutora.com.br/imoveis/casamerica"></a>
+                                      <div class="categorias">
+                                              <a href="https://www.cmoconstrutora.com.br/imoveis/filtro/categoria=lancamento" style="background: #1782b4">Lançamento</a>
+                                          </div>
+                                    <div class="detalhes">
+                    <h4><a href="https://www.cmoconstrutora.com.br/imoveis/casamerica">Casamérica</a></h4>
+                    <span class="endereco">Parque Amazônia</span>
+                    <span class="chamada">
+                                            
+                      
+                    </span>
+                  </div>
+                </div>
+                      </div>
+                <div id="cat-pronto-para-morar" class="lista-empreendimentos  clearfix">
+
+                            <div class="empreendimento-item" style="background-image: url(https://www.cmoconstrutora.com.br/public/uploads/cache/5d0f28bd828e61590821780706276156-414x610.jpg);">
+                  <a href="https://www.cmoconstrutora.com.br/imoveis/ilumi-bueno-residencias"></a>
+                                      <div class="categorias">
+                                              <a href="https://www.cmoconstrutora.com.br/imoveis/filtro/categoria=pronto-para-morar" style="background: #73b175">Pronto para morar</a>
+                                          </div>
+                                    <div class="detalhes">
+                    <h4><a href="https://www.cmoconstrutora.com.br/imoveis/ilumi-bueno-residencias">Ilumi Bueno Residências</a></h4>
+                    <span class="endereco">Setor Bueno</span>
+                    <span class="chamada">
+                      2Q e 3Q                      |
+                      58 a 109m²
+                    </span>
+                  </div>
+                </div>
+                            <div class="empreendimento-item" style="background-image: url(https://www.cmoconstrutora.com.br/public/uploads/cache/dc5d7418e23e139f93d224e8386617cc-414x610.jpg);">
+                  <a href="https://www.cmoconstrutora.com.br/imoveis/bueno-park-residencial"></a>
+                                      <div class="categorias">
+                                              <a href="https://www.cmoconstrutora.com.br/imoveis/filtro/categoria=pronto-para-morar" style="background: #73b175">Pronto para morar</a>
+                                          </div>
+                                    <div class="detalhes">
+                    <h4><a href="https://www.cmoconstrutora.com.br/imoveis/bueno-park-residencial">Bueno Park Residencial</a></h4>
+                    <span class="endereco">Setor Bueno</span>
+                    <span class="chamada">
+                      2Q e 3Q                      |
+                      63 a 189m²
+                    </span>
+                  </div>
+                </div>
+                            <div class="empreendimento-item" style="background-image: url(https://www.cmoconstrutora.com.br/public/uploads/cache/135a63124329bb84f6d67a606c525019-414x610.jpg);">
+                  <a href="https://www.cmoconstrutora.com.br/imoveis/alameda-leste"></a>
+                                      <div class="categorias">
+                                              <a href="https://www.cmoconstrutora.com.br/imoveis/filtro/categoria=pronto-para-morar" style="background: #73b175">Pronto para morar</a>
+                                          </div>
+                                    <div class="detalhes">
+                    <h4><a href="https://www.cmoconstrutora.com.br/imoveis/alameda-leste">Alameda Leste</a></h4>
+                    <span class="endereco">Negrão de Lima</span>
+                    <span class="chamada">
+                      2Q e 3Q                      |
+                      64 a 90m²
+                    </span>
+                  </div>
+                </div>
+                            <div class="empreendimento-item" style="background-image: url(https://www.cmoconstrutora.com.br/public/uploads/cache/f24d2b0ec568fc83abc6f482c015cffe-414x610.jpg);">
+                  <a href="https://www.cmoconstrutora.com.br/imoveis/ritmo-bueno"></a>
+                                      <div class="categorias">
+                                              <a href="https://www.cmoconstrutora.com.br/imoveis/filtro/categoria=pronto-para-morar" style="background: #73b175">Pronto para morar</a>
+                                          </div>
+                                    <div class="detalhes">
+                    <h4><a href="https://www.cmoconstrutora.com.br/imoveis/ritmo-bueno">Ritmo Bueno</a></h4>
+                    <span class="endereco">Setor Bueno</span>
+                    <span class="chamada">
+                      1QQ, 2Q e 3Q                      |
+                      39 a 88m²
+                    </span>
+                  </div>
+                </div>
+                      </div>
+      
+      <div class="link-todos">
+        <a href="https://www.cmoconstrutora.com.br/imoveis" class="btn btn-default">Todos os empreendimentos <i class="arrow-white"></i></a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="call-to-action">
+  <div class="container-fluid">
+
+    <div class="row">
+      <div class="col-lg-6">
+        <div class="box-cta">
+          <h3 class="title">Financiamento Imobiliário.</h3>
+          <span class="chamada">Faça sua simulação online aqui.</span>
+          <a href="https://www.cmoconstrutora.com.br/financiamento" class="btn btn-default blue">Saiba mais <i class="arrow-white"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <img class="img-fluid" src="https://www.cmoconstrutora.com.br/public/images/conteudo/img-cta.png" alt="" />
+      </div>
+    </div>
+
+  </div>
+</section>
+  <section id="blog">
+          <div class="row no-gutters">
+        <div class="col-sm-6 matchHeight">
+          <div class="imagem" style="background-image: url(https://cmoconstrutora.com.br/blog/wp-content/uploads/2025/09/front-view-couple-receiving-keys-3d96a5e7-39cf-40a2-aa79-9d2f388d817b.jpg);">
+            <div class="box-titulo">
+              <a href="https://cmoconstrutora.com.br/blog/" target="_blank">
+                <img class="img-fluid" src="https://www.cmoconstrutora.com.br/public/images/logo-blog.png" alt="Blog" />
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 matchHeight">
+          <div class="blog-leitura">
+            <div class="categoria"><a href="javascript:;">Dicas</a></div>
+            <h4 class="titulo"><a href="https://cmoconstrutora.com.br/blog/dicas/comprar-apartamento-em-2025-guia-pratico-com-dicas-para-comecar-do-jeito-certo/" target="_blank">Comprar Apartamento em 2025: Guia Prático com Dicas para Começar do Jeito Certo</a></h4>
+            <div class="entry-text">
+              <p>Se comprar um apartamento está entre suas metas para 2025, este é o momento ideal para começar a se organizar. Com o cenário atual do mercado imobiliário e as oportunidades que surgem com novos empreendimentos, é possível transformar esse sonho em realidade com mais segurança e planejamento. A seguir, reunimos três passos essenciais para te ajudar a conquistar seu imóvel próprio ainda neste ano: 1. Invista em imóveis na planta Comprar um apartamento na planta é uma das formas mais vantajosas de entrar no mercado imobiliário. Os preços iniciais são mais acessíveis, o que facilita o financiamento e amplia as [&#8230;]</p>
+            </div>
+            <div class="leia-mais">
+              <a href="https://cmoconstrutora.com.br/blog/dicas/comprar-apartamento-em-2025-guia-pratico-com-dicas-para-comecar-do-jeito-certo/" target="_blank" class="btn btn-default">Ler no blog <i class="arrow-white"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      </section>
+
+<section id="sociais">
+  <div class="row no-gutters align-items-center">
+    <div class="col-lg-3 col-sm-6 matchHeight">
+      <div class="redes-sociais facebook">
+        <div class="social">
+          <a target="_blank" href="https://facebook.com/cmoconstrutora">
+            <img src="https://www.cmoconstrutora.com.br/public/images/icon_facebook.png" alt="Facebook" />
+          </a>
+          <a target="_blank" href="https://facebook.com/cmoconstrutora">/cmoconstrutora</a>
+          <span class="desc">Siga, curta e compartilhe</span>
+        </div>
+      </div>
+    </div>
+    <div class="col-lg-3 col-sm-6 matchHeight">
+      <div class="redes-sociais instagram">
+        <div class="social">
+          <a target="_blank" href="https://instagram.com/cmoconstrutora">
+            <img src="https://www.cmoconstrutora.com.br/public/images/icon_instagram.png" alt="Instagram" />
+          </a>
+          <a target="_blank" href="https://instagram.com/cmoconstrutora">@cmoconstrutora</a>
+          <span class="desc">Siga, curta e compartilhe</span>
+        </div>
+      </div>
+    </div>
+      </div>
+</section>
+
+<section id="atendimento" class="s-p">
+  <div class="container col-xs-s-p">
+    <div class="content">
+      <div class="list-atendimento">
+        <div class="bloco-titulo">
+          <div class="icon"></div>
+          <div class="text">
+            <p class="up">Fale com nossa</p>
+            <span class="down">Central de Vendas</span>
+          </div>
+        </div>
+                  <div class="whatsapp">
+            <!-- <a href="https://api.whatsapp.com/send?phone=55&text=Olá, poderia me passar mais informações?" target="_blank"> -->
+            <div class="icon"></div>
+            <div class="text">
+              <p class="up">Telefone de Vendas</p>
+              <span class="down">(62) 3216-4272</span>
+            </div>
+          </div>
+        
+        <div class="email">
+          <a href="javascript:;" data-toggle="tooltip" data-placement="top" title="E-mail" onclick="ctaForm('por-e-mail', 450, '', 450, 'https:/\/www.cmoconstrutora.com.br/');">
+            <div class=" icon">
+            </div>
+            <div class="text">
+              <p class="up">Atendimento de Vendas</p>
+              <span class="down">Por e-mail</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- <div class="chat">
+          <a href="javascript:;">
+            <div class="icon"></div>
+            <div class="text">
+              <p class="up">Atendimento</p>
+              <span class="down">Via chat</span>
+            </div>
+          </a>
+        </div> -->
+      </div>
+    </div>
+  </div>
+</section>	<footer id="footer">
+		<div class="container-fluid">
+
+			<div class="rodape">
+				<div class="row">
+					<div class="col-lg-4 col-xl-4">
+						<div class="logo-footer">
+							<a href="https://www.cmoconstrutora.com.br/">
+								<img src="https://www.cmoconstrutora.com.br/public/images/logo.png" alt="CMO Construtora" />
+							</a>
+						</div>
+						<div class="lei">
+							<p>Empreendimentos CMO
+																	<a href="https://www.cmoconstrutora.com.br/public/uploads/9d387170cd30ac2ed6a1ffcf1229c478.pdf" target="_blank">Lei nº 19.410</a>
+															</p>
+						</div>
+					</div>
+
+					<div class="col-lg-4 col-xl-2 col-sm-6">
+						<div class="menu-footer">
+							<h4>Sobre</h4>
+							<ul>
+								<li><a href="https://www.cmoconstrutora.com.br/sobre-a-cmo">A CMO</a></li>
+								<li><a href="https://www.cmoconstrutora.com.br/historia">História</a></li>
+								<li><a href="https://cmoconstrutora.com.br/cmo-mais">CMO + ESG</a></li>
+								<li><a href="https://www.cmoconstrutora.com.br/premios">Prêmios</a></li>
+							</ul>
+
+						</div>
+					</div>
+
+					<div class="col-lg-4 col-xl-2 col-sm-6">
+						<div class="menu-footer">
+							<h4>Empreendimentos</h4>
+
+															<ul>
+																			<li><a href="https://www.cmoconstrutora.com.br/imoveis/filtro/categoria=em-obras">Em Obras</a></li>
+																			<li><a href="https://www.cmoconstrutora.com.br/imoveis/filtro/categoria=lancamento">Lançamento</a></li>
+																			<li><a href="https://www.cmoconstrutora.com.br/imoveis/filtro/categoria=pronto-para-morar">Pronto para morar</a></li>
+																	</ul>
+													</div>
+					</div>
+
+					<div class="col-lg-4 col-xl-2 col-sm-6">
+						<div class="menu-footer">
+							<h4>Informações</h4>
+
+							<ul>
+								<li><a href="https://www.cmoconstrutora.com.br/financiamento">Financiamento</a></li>
+								<li><a href="https://www.cmoconstrutora.com.br/perguntas-frequentes">Perguntas Frequentes</a></li>
+								<li><a href="https://www.cmoconstrutora.com.br/stand-de-vendas">Stand de vendas</a></li>
+								<li><a href="https://cmoconstrutora.com.br/blog/" target="_blank">Blog</a></li>
+								<li><a href="https://www.cmoconstrutora.com.br/contato">Entre em contato</a></li>
+							</ul>
+
+							<h4>Área restrita</h4>
+
+							<ul>
+								<li><a href="https://www.cmoconstrutora.com.br/sou-cliente">Sou cliente</a></li>
+								<li><a href="https://www.cmoconstrutora.com.br/sou-corretor">Sou corretor</a></li>
+							</ul>
+
+						</div>
+					</div>
+
+					<div class="col-lg-4 col-xl-2 col-sm-6">
+						<div class="menu-footer">
+
+							<h4>Políticas</h4>
+
+							<ul>
+																		<li><a href="https://www.cmoconstrutora.com.br/politicas/politica-de-atendimento">Política de Atendimento</a></li>
+																		<li><a href="https://www.cmoconstrutora.com.br/politicas/politica-de-assistencia-tecnica">Política de Assistência Técnica</a></li>
+																		<li><a href="https://www.cmoconstrutora.com.br/politicas/politica-de-trabalhe-conosco">Política de Trabalhe Conosco</a></li>
+																		<li><a href="https://www.cmoconstrutora.com.br/politicas/politica-de-fornecimento">Política de Fornecimento</a></li>
+																		<li><a href="https://www.cmoconstrutora.com.br/politicas/politica-ofereca-um-terreno">Política Ofereça um terreno</a></li>
+																		<li><a href="https://www.cmoconstrutora.com.br/politicas/politica-de-sugestoes-e-reclamacoes">Política de Sugestões e Reclamações</a></li>
+																		<li><a href="https://www.cmoconstrutora.com.br/politicas/politica-de-ouvidoria">Política de Ouvidoria</a></li>
+																<li><a href="https://www.cmoconstrutora.com.br/politicas/politica-de-privacidade">Política de Privacidade</a></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="rodape">
+				<div class="row">
+
+					<div class="col-lg-6 col-xl-4 col-sm-6">
+						<div class="menu-footer">
+							<h4>Onde estamos</h4>
+							<div class="localizacao">
+								<p>Rua T-55, nº 930, Ed. Walk Bueno Business & LifeStyle, <br />
+6º andar – Setor Bueno - Goiânia/GO <br>
+									(62) 3216-4272								</p>
+							</div>
+						</div>
+					</div>
+
+					<div class="col-lg-6 col-xl-4 col-sm-6">
+						<div class="menu-footer">
+							<h4>Acompanhe a CMO</h4>
+
+							<ul class="redes-sociais">
+								<li><a href="https://instagram.com/cmoconstrutora" target="_blank"><i class="instagram"></i></a></li>								<li><a href="https://facebook.com/cmoconstrutora" target="_blank"><i class="facebook"></i></a></li>								<li><a href="https://www.youtube.com/user/CMOConstrutora" target="_blank"><i class="youtube"></i></a></li>								<li><a href="https://www.linkedin.com/company/1248063" target="_blank"><i class="linkedin"></i></a></li>							</ul>
+						</div>
+					</div>
+
+					<div class="col-lg-12 col-xl-4">
+						<div class="menu-footer">
+							<h4>Receba novidades da CMO por e-mail</h4>
+
+							<div id="newsletter">
+								<form id="form-newsletter" method="post">
+									<div class="input-news">
+										<input type="text" name="nome_news" placeholder="Seu nome" />
+									</div>
+									<div class="input-news">
+										<input type="text" name="email_news" placeholder="Seu e-mail" />
+									</div>
+									<div class="button-news">
+										<button class="btn-news submit-news"><i class="arrow-white"></i></button>
+									</div>
+									<div class="msg-retorno-news"></div>
+								</form>
+							</div>
+
+						</div>
+					</div>
+
+				</div>
+			</div>
+		</div>
+
+		<div class="box-assign">
+			<div class="container-fluid">
+				<div class="row">
+					<div class="col-sm-6">
+						<div class="copyright">
+							<span>© CMO Construtora. Todos os direitos reservados.</span>
+						</div>
+					</div>
+					<div class="col-sm-6">
+						<div class="developer">
+							<a href="https://agenciaweek.com.br?utm_source=criacao_de_site&utm_medium=assinatura_site&utm_campaign=cmoconstrutora" target="_blank"><img src="https://www.cmoconstrutora.com.br/public/images/week.png" alt="WEEK Agência Digital" /></a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+					<div class="cookies_lgpd">
+				<div class="in">
+					<div class="texto">
+						<p>Utilizamos cookies e outras tecnologias semelhantes para oferecer melhor experiência, melhorar o desempenho, analisar como você interage em nosso site e personalizar conteúdo. Ao utilizar este site, você concorda com a nossa <a href="https://cmoconstrutora.com.br/politicas/politica-de-privacidade">Política de Privacidade</a>.</p>					</div>
+					<div class="botao">
+						<button type="button" class="btn">Ok, eu aceito</button>
+					</div>
+				</div>
+			</div>
+			</footer>
+	</div>
+
+	
+	
+	<div id="defaultModal" class="iziModal"></div>
+
+	<!-- duotalk - chatbot inteligente -->
+	<script type='text/javascript'>
+		window.__cb = window.__cb || {};
+		window.__cb.id = "5f9b11f08c6bc03ae108ee0a";
+		(function() {
+			var be = document.createElement('script');
+			be.type = 'text/javascript';
+			be.async = true;
+			be.src = ('https:' == document.location.protocol ? 'https://' : 'http://') + 'cdn.duotalk.com.br/widget/plugin.js';
+			var s = document.getElementsByTagName('script')[0];
+			s.parentNode.insertBefore(be, s);
+		})();
+	</script>
+
+	<!-- Plugins -->
+	<script src="https://www.cmoconstrutora.com.br/public/plugins/bootstrap/js/bootstrap.min.js"></script>
+	<script src="https://www.cmoconstrutora.com.br/public/plugins/owl-carousel/owl.carousel.min.js"></script>
+	<script src="https://www.cmoconstrutora.com.br/public/plugins/slick/slick.min.js"></script>
+	<script src="https://www.cmoconstrutora.com.br/public/plugins/fancybox/jquery.fancybox.min.js"></script>
+	<script src="https://www.cmoconstrutora.com.br/public/javascript/isotope.pkgd.min.js"></script>
+	<script src="https://www.cmoconstrutora.com.br/public/javascript/jquery.multimask.js"></script>
+	<script src="https://www.cmoconstrutora.com.br/public/javascript/jquery.matchHeight.js"></script>
+	<script src="https://www.cmoconstrutora.com.br/public/plugins/iziModal/js/iziModal.min.js"></script>
+	<script src="https://www.cmoconstrutora.com.br/public/javascript/fitvids.js"></script>
+	<script src="https://www.cmoconstrutora.com.br/public/plugins/jquery.mCustomScrollbar/jquery.mCustomScrollbar.js"></script>
+	<script src="https://www.cmoconstrutora.com.br/public/plugins/sweetalert2/dist/sweetalert2.all.min.js"></script>
+	<script src="https://www.cmoconstrutora.com.br/public/javascript/scripts.js?20250923034403"></script>
+	<script src="https://www.cmoconstrutora.com.br/public/javascript/scripts_form.js?20250923034403"></script>
+
+	
+			<script type="text/javascript">
+        (function(){function loadScript(url,callback){var script=document.createElement('script');script.type='text/javascript',script.readyState?script.onreadystatechange=function(){(script.readyState=='loaded'||script.readyState=='complete')&&(script.onreadystatechange=null,callback());}:script.onload=function(){callback();},script.src=url,document.getElementsByTagName('head')[0].appendChild(script);}loadScript('https://cdn.appfacilita.com/static/plugins/jquery.form-tracker.min.js?v=1.5',function(){facilitaFormTrackerFnc({i:'cmo'});});}());
+    </script>
+
+<script type="text/javascript">
+(function(n,v,g){o='Navegg';if(!n[o]){
+a=v.createElement('script');a.src=g;b=document.getElementsByTagName('script')[0];
+b.parentNode.insertBefore(a,b);n[o]=n[o]||function(parms){
+n[o].q=n[o].q||[];n[o].q.push([this, parms])};} })
+(window, document, 'https://tag.navdmp.com/universal.min.js');
+window.naveggReady = window.naveggReady||[];
+window.nvg34529 = new Navegg({
+acc: 34529
+});
+</script>
+
+<!-- rd -->
+<script type="text/javascript" async src="https://d335luupugsy2.cloudfront.net/js/loader-scripts/e8c57339-6efa-4d0b-9d0b-a140fe1f8b12-loader.js" ></script>	
+	</body>
+
+	</html>
